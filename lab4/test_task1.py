@@ -1,3 +1,4 @@
+# Подсчёт гласных (unittest)
 import unittest
 
 VOWELS = set("aeiouаеёиоуыэюя")
