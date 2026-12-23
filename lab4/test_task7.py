@@ -15,11 +15,11 @@ def test_valid_password():
     assert is_strong_password("Abcdef1!") is True
 
 @pytest.mark.parametrize("password", [
-    "Ab1!xyz",   # короткий
-    "Abcdefg!",  # нет цифры
-    "abcdef1!",  # нет заглавной
-    "ABCDEF1!",  # нет строчной
-    "Abcdefg1",  # нет спецсимвола
+    "nameDm7",   # короткий
+    "Namedmy!",  # нет цифры
+    "namedm7!",  # нет заглавной
+    "NAMEDM7!",  # нет строчной
+    "Nameddmmyy",  # нет спецсимвола
 ])
 def test_weak_password(password):
     assert is_strong_password(password) is False

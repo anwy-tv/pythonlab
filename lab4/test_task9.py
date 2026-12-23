@@ -14,14 +14,14 @@ def word_frequency(text):
 
 @pytest.fixture
 def case_text():
-    return "Cat cat CAT dog"
+    return "Soup soup SOUP tea"
 
 @pytest.fixture
 def punctuation_text():
     return "Привет, мир! «Мир» — прекрасен..."
 
 def test_case(case_text):
-    assert word_frequency(case_text) == {"cat": 3, "dog": 1}
+    assert word_frequency(case_text) == {"soup": 3, "tea": 1}
 
 def test_punctuation(punctuation_text):
     assert word_frequency(punctuation_text) == {

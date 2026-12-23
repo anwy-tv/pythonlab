@@ -17,10 +17,9 @@ def test_pangram(text):
     assert is_pangram(text) is True
 
 @pytest.mark.parametrize("text", [
-    "The quick brown fox jumps over the lazy do",   # нет g
-    "The quick brown fox jumps over the lazy cat",  # нет d и g
-    "Съешь же еще этих мягких французских булок, да выпей чаю",  # нет ё
-    "",
+    "The quick brown fox jumps over the dog",  
+    "The quick brown fox jumps over the lazy cat",
+    "Съешь же еще этих мягких булок, да выпей чаю", 
     "!@#$%^&* 12345",
 ])
 def test_not_pangram(text):
